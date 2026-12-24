@@ -7,8 +7,8 @@
       "devDependencies": {
         "@eslint/js": "~10.0.1",
         "@sudobility/design": "^1.1.72",
-        "@sudobility/resources_client": "^0.1.4",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/resources_client": "^0.1.5",
+        "@sudobility/types": "^1.11.3",
         "@types/react": "~19.3.0",
         "@typescript-eslint/eslint-plugin": "~8.72.0",
         "@typescript-eslint/parser": "~8.72.0",
@@ -29,8 +29,8 @@
       },
       "peerDependencies": {
         "@sudobility/design": "^1.1.72",
-        "@sudobility/resources_client": "^0.1.4",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/resources_client": "^0.1.5",
+        "@sudobility/types": "^1.11.3",
         "react": ">=18",
         "react-native": ">=0.74",
       },
@@ -357,9 +357,9 @@
 
     "@sudobility/design": ["@sudobility/design@1.1.72", "https://npm.pkg.github.com/download/@sudobility/design/1.1.72/ee29355781de03bb2e14986a51b75f8aaba4cd1b", { "peerDependencies": { "clsx": ">=2.0.0", "tailwind-merge": ">=2.0.0" } }, "sha512-gYRtMzHvVTZqLO3j0R9HLA8+gHnSl2GZ+swbPTL1+itfPIpBt0dr+k5AkaLFYar1pbL5XG+GpPtm/9oguSPj+A=="],
 
-    "@sudobility/resources_client": ["@sudobility/resources_client@0.1.4", "https://npm.pkg.github.com/download/@sudobility/resources_client/0.1.4/4bad0ada7a118792e7f474b4a7ae0b1c5a0842f0", { "peerDependencies": { "@sudobility/types": "^1.11.2", "react": "^18.0.0 || ^19.0.0" } }, "sha512-LswK+TanscGdzmoOyHE1TvvQj21HhhHHCoS8lngWC46fREfTG9fJzmq5cHPL3L1kNxCp8TG7kaQ0RAVEsCMWow=="],
+    "@sudobility/resources_client": ["@sudobility/resources_client@0.1.5", "https://npm.pkg.github.com/download/@sudobility/resources_client/0.1.5/62b325dc30e000cfe231d787430b150e3000ae81", { "peerDependencies": { "@sudobility/types": "^1.11.3", "react": "^18.0.0 || ^19.0.0" } }, "sha512-VB4p6GAijnQNojv0tS5/rA8ACsnyms0rtb1MVuwjwuta92TfUOP1+tm8wgq84519rfxQxQqiNQOSOErpwRbjQg=="],
 
-    "@sudobility/types": ["@sudobility/types@1.11.2", "https://npm.pkg.github.com/download/@sudobility/types/1.11.2/d6d0b1809eaca31ef737646032cc431111b58a49", {}, "sha512-gg+bPtcOGNETDt9oNdjcn7R22EfFWmRxMOhj0ADwulBJ9tJ4NaMaXkrTtkWF+figSDZqmD9a9kodgOHseq8gsQ=="],
+    "@sudobility/types": ["@sudobility/types@1.11.3", "https://npm.pkg.github.com/download/@sudobility/types/1.11.3/b7f1501bb89ffdc505bf3114e8d65b55bf8bcee8", {}, "sha512-XswVTxAzl/44OKF45ZB6HN8gEDDsxSlHIjl0feed2JhKRrDtpToHApONa81D2g3s9y5rCyR8LVCjXI3HuBeGRQ=="],
 
     "@types/babel__core": ["@types/babel__core@7.20.5", "", { "dependencies": { "@babel/parser": "^7.20.7", "@babel/types": "^7.20.7", "@types/babel__generator": "*", "@types/babel__template": "*", "@types/babel__traverse": "*" } }, "sha512-qoQprZvz5wQFJwMDqeseRXWv3rqMvhgpbXFfVyWhbx9X47POIA6i/+dXefEmZKoAgOaTdaIgNSMqMIU61yRyzA=="],
 
